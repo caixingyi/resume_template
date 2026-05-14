@@ -1,0 +1,59 @@
+\documentclass{setting}
+\begin{document}
+\pagenumbering{gobble}
+
+% 图片占位说明:
+% 1. 将个人照片保存为 photo.png，学校/公司标识保存为 logo.png。
+% 2. 若图片不存在，模板会自动显示占位框，方便先编辑内容。
+\nameWithImages{姓名}{photo-placeholder.png}{tju-logo.png}
+\vspace{1.0ex}
+\contactInfoWithLocation{手机号}{邮箱@example.com}{城市 / 求职意向}
+
+\logosection{\faGraduationCap}{教育经历}
+\datedline{\textbf{学校名称 \quad 985 / 211 / 双一流 / 其他亮点}}{\dateRange{入学年月}{毕业年月}}
+\datedline{\biInfo{学院名称}{专业名称}}{学历}
+\begin{itemize}
+  \item 成绩排名: GPA / 排名 / 专业前 X\%，可填写与岗位相关的高价值信息。
+  \item 荣誉奖项: 奖学金、三好学生、优秀毕业生、优秀干部等。
+  \item 相关课程: 数据结构、操作系统、计算机网络、数据库、机器学习等。
+\end{itemize}
+
+\logosection{\faWrench}{科研与项目经历}
+\datedline{\textbf{项目 / 论文 / 实习名称}}{角色 / 作者排序 / 岗位}
+\datedline{\biInfo{单位 / 会议 / 公司}{技术栈 / 级别 / 场景}}{\dateRange{开始年月}{结束年月}}
+\begin{itemize}
+  \item 背景与目标: 用一句话说明业务问题、科研问题或项目价值，避免只罗列技术名词。
+  \item 工作内容: 描述你负责的核心模块、算法、接口、实验、工程实现或协作方式。
+  \item 结果产出: 量化效果，如性能提升 X\%、延迟降低 X\%、覆盖用户 X 人、论文录用等。
+\end{itemize}
+
+\datedline{\textbf{第二个项目名称}}{角色}
+\datedline{\biInfo{项目来源 / 团队}{技术栈}}{\dateRange{开始年月}{结束年月}}
+\begin{itemize}
+  \item 说明你独立完成或主导的部分，突出问题拆解、实现难点和工程质量。
+  \item 写清楚可验证的成果，如上线、获奖、开源 Star、实验指标或业务指标。
+\end{itemize}
+
+\logosection{\faTrophy}{竞赛与奖项}
+\datedline{竞赛 / 奖项名称一}{国家级 / 省级 / 校级}
+\datedline{竞赛 / 奖项名称二}{国家级 / 省级 / 校级}
+\datedline{竞赛 / 奖项名称三}{国家级 / 省级 / 校级}
+\datedline{奖学金 / 荣誉称号}{获奖时间}
+
+\logosection{\faCode}{专业技能}
+\begin{itemize}[parsep=0.5ex]
+  \item 编程与算法: 熟悉 Python、C++、Java、Go 等，具备数据结构与算法基础。
+  \item 后端 / 前端 / 客户端: 按目标岗位填写框架、工程实践、接口设计、性能优化等能力。
+  \item 数据库与中间件: 熟悉 MySQL、Redis、消息队列、搜索引擎或常见数据建模方法。
+  \item AI / 数据 / 研究能力: 填写机器学习、深度学习、强化学习、数据分析、实验设计等能力。
+  \item 工程工具: 熟悉 Linux、Git、Docker、CI/CD、单元测试、文档写作或 Agent 辅助开发工具。
+\end{itemize}
+
+\logosection{\faInfoCircle}{其他信息}
+\begin{itemize}
+  \item 语言能力: CET-4 / CET-6 / IELTS / TOEFL / 其他。
+  \item 个人主页: GitHub / 博客 / 作品集 / 论文链接。
+  \item 求职方向: 后端开发 / 算法工程 / AI Infra / 数据分析 / 产品运营等。
+\end{itemize}
+
+\end{document}
